@@ -204,7 +204,7 @@ namespace ScreenMagnifier
                     UnregisterHotKey(handle, HOTKEY_ID);
                 }
             }
-            catch { /* Игнорируем ошибки */ }
+            catch {}
         }
 
         // Метод для закрытия приложения извне (например, из трея)
